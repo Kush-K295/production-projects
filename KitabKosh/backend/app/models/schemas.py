@@ -3,7 +3,7 @@ from typing import List, Optional
 
 class inputpayload(BaseModel):
     query: str = Field(..., min_length=1)
-    nresults : int = Field(5, ge=1, le=20)
+    nresults : int = Field(5, ge=1, le=50)
 
 class outputpayload(BaseModel):
     title : str
